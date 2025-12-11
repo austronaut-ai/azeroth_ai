@@ -1,0 +1,25 @@
+# Lua compiled files
+*.luac
+
+# Test coverage reports
+luacov.*.out
+luacov.report.out
+luacov.stats.out
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Backup files
+*.bak
+*.backup
+
+# Logs
+*.log

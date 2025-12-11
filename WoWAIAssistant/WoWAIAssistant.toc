@@ -1,0 +1,34 @@
+## Interface: 110002
+## Title: WoW AI Assistant
+## Notes: AI-powered assistant for achievements, collections, and game knowledge
+## Author: Your Name
+## Version: 1.0.0
+## SavedVariables: WoWAIAssistantDB
+## OptionalDeps: Ace3
+
+# Core initialization
+Core\Init.lua
+
+# Data models
+Models\PlayerData.lua
+Models\ChatMessage.lua
+Models\APIRequest.lua
+Models\AddonSettings.lua
+
+# Data collection
+Data\AchievementCollector.lua
+Data\CollectionCollector.lua
+
+# Communication
+Communication\APIClient.lua
+Communication\RequestQueue.lua
+
+# UI components
+UI\ChatFrame.lua
+UI\SettingsPanel.lua
+
+# Controller
+Controller\AddonController.lua
+
+# Main entry point
+WoWAIAssistant.lua
